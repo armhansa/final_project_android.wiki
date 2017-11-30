@@ -47,4 +47,4 @@ Ex. Users response
 ## Link VDO Presentation
 
 ## Link Apk
-https://github.com/armhansa/final_project_android/releases/download/CutePid_v1.0/app-release.apk
+[https://github.com/armhansa/final_project_android/releases/download/CutePid_v1.0/CutePid.apk](https://github.com/armhansa/final_project_android/releases/download/CutePid_v1.0/CutePid.apk)
