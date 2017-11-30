@@ -26,11 +26,11 @@
 [![setProfile.th.png](https://www.picz.in.th/images/2017/12/01/setProfile.th.png)](https://www.picz.in.th/image/djd2tW)
 [![setBirthDay.th.png](https://www.picz.in.th/images/2017/12/01/setBirthDay.th.png)](https://www.picz.in.th/image/djdDgS)[![setGender.th.png](https://www.picz.in.th/images/2017/12/01/setGender.th.png)](https://www.picz.in.th/image/djdA2n)
 [![setPassword.th.png](https://www.picz.in.th/images/2017/12/01/setPassword.th.png)](https://www.picz.in.th/image/djdPFg)
-[![chat.th.png](https://www.picz.in.th/images/2017/12/01/chat.th.png)](https://www.picz.in.th/image/djdqlk)
-[![editInfo.th.png](https://www.picz.in.th/images/2017/12/01/editInfo.th.png)](https://www.picz.in.th/image/djdUTl)
-[![home.th.png](https://www.picz.in.th/images/2017/12/01/home.th.png)](https://www.picz.in.th/image/djdj8V)
 [![profile.th.png](https://www.picz.in.th/images/2017/12/01/profile.th.png)](https://www.picz.in.th/image/djdo7Q)
+[![home.th.png](https://www.picz.in.th/images/2017/12/01/home.th.png)](https://www.picz.in.th/image/djdj8V)
+[![chat.th.png](https://www.picz.in.th/images/2017/12/01/chat.th.png)](https://www.picz.in.th/image/djdqlk)
 [![setting.th.png](https://www.picz.in.th/images/2017/12/01/setting.th.png)](https://www.picz.in.th/image/djdCl2)
+[![editInfo.th.png](https://www.picz.in.th/images/2017/12/01/editInfo.th.png)](https://www.picz.in.th/image/djdUTl)
 
 
 
