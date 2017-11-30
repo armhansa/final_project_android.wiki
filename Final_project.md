@@ -25,6 +25,16 @@
 
 
 ## API ที่ใช้ประกอบไปด้วย
+
 ### URL
 [https://cutepid-7bc10.firebaseio.com](https://cutepid-7bc10.firebaseio.com)
-[Api](https://cutepid-7bc10.firebaseio.com/users.json)
+
+### GET
+[https://cutepid-7bc10.firebaseio.com/users.json](https://cutepid-7bc10.firebaseio.com/users.json)
+Ex. Users response
+![get_ex](https://firebasestorage.googleapis.com/v0/b/cutepid-7bc10.appspot.com/o/Present%2Fsc.PNG?alt=media&token=4a42b16b-1428-4782-ad94-cf896cdda4c2)
+
+## Link VDO Presentation
+
+## Link Apk
+https://github.com/armhansa/final_project_android/releases/download/CutePid_v1.0/app-release.apk
