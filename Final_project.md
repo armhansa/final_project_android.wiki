@@ -1,4 +1,6 @@
-# ความสามารถของแอพ
+# รายละเอียดของ Project นี้
+
+## ความสามารถของแอพ
 1. สามารถ Login ผ่านเฟสบุ๊ค และดึงภาพจาก Facebook มาตั้งดิสได้
 2. สามารถลงรูปภาพ และข้อมูลของตนได้
 3. สามารถคัดกรองคนที่ต้องการเห็นได้
@@ -10,13 +12,19 @@
 8. สามารถเข้าสู่ระบบด้วยเบอร์โทรได้
 9. สามารถแก้ไขข้อมูลได้ (ข้อมูลอัพเดตแบบเรียลไทม์)
 
-# การออกแบบ UI
+## การออกแบบ User Interface
+หน้าแรกของการ Login จะใช้สีโทนมืดเนื่องจากต้องการให้ผู้ใช้รู้สึกเหงา และเมื่อผ่านพ้นช่วงของการลงทะเบียนมา
+ผู้ใช้จะพบกับสีที่สวยงาม เพื่อนเป็นการบอกว่า แอปพลิเคชันนี้จะเป็นตัวช่วยให้ผู้ใช้ได้คลายเหงา และอาจจะทำให้ได้พบรักแท้ก็เป็นได้
+ส่วนเรื่องของการออกแบบปุ่มหรือ Input ต่างๆ ใช้หลักการของ Visability นั่นคือ ใช้ปุ่มที่มีขนาดที่ใหญ่ๆ
+เพื่อนเน้นให้สามารถเห็นได้อย่างง่ายดาย
+
 [![first.md.png](https://www.picz.in.th/images/2017/12/01/first.md.png)](https://www.picz.in.th/image/djd5vv)
 [![home.md.png](https://www.picz.in.th/images/2017/12/01/home.md.png)](https://www.picz.in.th/image/djdj8V)
-
 [![chat.th.png](https://www.picz.in.th/images/2017/12/01/chat.th.png)](https://www.picz.in.th/image/djdqlk) [![editInfo.th.png](https://www.picz.in.th/images/2017/12/01/editInfo.th.png)](https://www.picz.in.th/image/djdUTl) [![password.th.png](https://www.picz.in.th/images/2017/12/01/password.th.png)](https://www.picz.in.th/image/djdOBE) [![phone.th.png](https://www.picz.in.th/images/2017/12/01/phone.th.png)](https://www.picz.in.th/image/djdbqN) [![profile.th.png](https://www.picz.in.th/images/2017/12/01/profile.th.png)](https://www.picz.in.th/image/djdo7Q) [![setBirthDay.th.png](https://www.picz.in.th/images/2017/12/01/setBirthDay.th.png)](https://www.picz.in.th/image/djdDgS) [![setGender.th.png](https://www.picz.in.th/images/2017/12/01/setGender.th.png)](https://www.picz.in.th/image/djdA2n) [![setPassword.th.png](https://www.picz.in.th/images/2017/12/01/setPassword.th.png)](https://www.picz.in.th/image/djdPFg) [![setProfile.th.png](https://www.picz.in.th/images/2017/12/01/setProfile.th.png)](https://www.picz.in.th/image/djd2tW) [![setting.th.png](https://www.picz.in.th/images/2017/12/01/setting.th.png)](https://www.picz.in.th/image/djdCl2)
 
 
 
-# API Firebase 
+## API ที่ใช้ประกอบไปด้วย
+### URL
+[https://cutepid-7bc10.firebaseio.com](https://cutepid-7bc10.firebaseio.com)
 [Api](https://cutepid-7bc10.firebaseio.com/users.json)
