@@ -12,17 +12,9 @@
 
 # การออกแบบ UI
 [![first.md.png](https://www.picz.in.th/images/2017/12/01/first.md.png)](https://www.picz.in.th/image/djd5vv)
-[![chat.md.png](https://www.picz.in.th/images/2017/12/01/chat.md.png)](https://www.picz.in.th/image/djdqlk)
-[![editInfo.md.png](https://www.picz.in.th/images/2017/12/01/editInfo.md.png)](https://www.picz.in.th/image/djdUTl)
 [![home.md.png](https://www.picz.in.th/images/2017/12/01/home.md.png)](https://www.picz.in.th/image/djdj8V)
-[![password.md.png](https://www.picz.in.th/images/2017/12/01/password.md.png)](https://www.picz.in.th/image/djdOBE)
-[![phone.md.png](https://www.picz.in.th/images/2017/12/01/phone.md.png)](https://www.picz.in.th/image/djdbqN)
-[![profile.md.png](https://www.picz.in.th/images/2017/12/01/profile.md.png)](https://www.picz.in.th/image/djdo7Q)
-[![setBirthDay.md.png](https://www.picz.in.th/images/2017/12/01/setBirthDay.md.png)](https://www.picz.in.th/image/djdDgS)
-[![setGender.md.png](https://www.picz.in.th/images/2017/12/01/setGender.md.png)](https://www.picz.in.th/image/djdA2n)
-[![setPassword.md.png](https://www.picz.in.th/images/2017/12/01/setPassword.md.png)](https://www.picz.in.th/image/djdPFg)
-[![setProfile.md.png](https://www.picz.in.th/images/2017/12/01/setProfile.md.png)](https://www.picz.in.th/image/djd2tW)
-[![setting.md.png](https://www.picz.in.th/images/2017/12/01/setting.md.png)](https://www.picz.in.th/image/djdCl2)
+
+[![chat.th.png](https://www.picz.in.th/images/2017/12/01/chat.th.png)](https://www.picz.in.th/image/djdqlk) [![editInfo.th.png](https://www.picz.in.th/images/2017/12/01/editInfo.th.png)](https://www.picz.in.th/image/djdUTl) [![password.th.png](https://www.picz.in.th/images/2017/12/01/password.th.png)](https://www.picz.in.th/image/djdOBE) [![phone.th.png](https://www.picz.in.th/images/2017/12/01/phone.th.png)](https://www.picz.in.th/image/djdbqN) [![profile.th.png](https://www.picz.in.th/images/2017/12/01/profile.th.png)](https://www.picz.in.th/image/djdo7Q) [![setBirthDay.th.png](https://www.picz.in.th/images/2017/12/01/setBirthDay.th.png)](https://www.picz.in.th/image/djdDgS) [![setGender.th.png](https://www.picz.in.th/images/2017/12/01/setGender.th.png)](https://www.picz.in.th/image/djdA2n) [![setPassword.th.png](https://www.picz.in.th/images/2017/12/01/setPassword.th.png)](https://www.picz.in.th/image/djdPFg) [![setProfile.th.png](https://www.picz.in.th/images/2017/12/01/setProfile.th.png)](https://www.picz.in.th/image/djd2tW) [![setting.th.png](https://www.picz.in.th/images/2017/12/01/setting.th.png)](https://www.picz.in.th/image/djdCl2)
 
 
 
