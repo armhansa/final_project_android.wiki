@@ -45,6 +45,7 @@ Ex. Users response
 ![get_ex](https://firebasestorage.googleapis.com/v0/b/cutepid-7bc10.appspot.com/o/Present%2Fsc.PNG?alt=media&token=4a42b16b-1428-4782-ad94-cf896cdda4c2)
 
 ## Link VDO Presentation
+[https://youtu.be/mL-p6ezUfuc](https://youtu.be/mL-p6ezUfuc)
 
 ## Link Apk
 [https://github.com/armhansa/final_project_android/releases/download/CutePid_v1.0/CutePid.apk](https://github.com/armhansa/final_project_android/releases/download/CutePid_v1.0/CutePid.apk)
