@@ -48,5 +48,10 @@ Ex. Users response
 [https://youtu.be/mL-p6ezUfuc](https://youtu.be/mL-p6ezUfuc)
 
 ## Link Apk
-[https://github.com/armhansa/final_project_android/releases/download/CutePid_v2.0/CutePid.apk](https://github.com/armhansa/final_project_android/releases/download/CutePid_v2.0/CutePid.apk)
 สามารถค้นหาคำว่า CutePid ได้ใน Google Play Store
+
+
+หรือ
+
+
+[https://github.com/armhansa/final_project_android/releases/download/CutePid_v2.0/CutePid.apk](https://github.com/armhansa/final_project_android/releases/download/CutePid_v2.0/CutePid.apk)
