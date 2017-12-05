@@ -51,7 +51,7 @@ Ex. Users response
 สามารถค้นหาคำว่า CutePid ได้ใน Google Play Store
 
 
-หรือ
+                    หรือ
 
 
 [https://github.com/armhansa/final_project_android/releases/download/CutePid_v2.0/CutePid.apk](https://github.com/armhansa/final_project_android/releases/download/CutePid_v2.0/CutePid.apk)
