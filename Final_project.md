@@ -50,3 +50,4 @@ Ex. Users response
 ## Link Apk
 [https://github.com/armhansa/final_project_android/releases/download/CutePid_v2.0/CutePid.apk](https://github.com/armhansa/final_project_android/releases/download/CutePid_v2.0/CutePid.apk)
 จะสามารถค้นหาคำว่า CutePid ได้ใน Google Play Store เร็วๆนี้
+[https://play.google.com/store/apps/details?id=com.armhansa.app.cutepid](https://play.google.com/store/apps/details?id=com.armhansa.app.cutepid)
