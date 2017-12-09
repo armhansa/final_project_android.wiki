@@ -52,6 +52,3 @@ Ex. Users response
 
 
 [https://play.google.com/store/apps/details?id=com.armhansa.app.cutepid&hl=th](https://play.google.com/store/apps/details?id=com.armhansa.app.cutepid&hl=th)
-
-
-* [https://github.com/armhansa/final_project_android/releases/download/CutePid_v2.0/CutePid.apk](https://github.com/armhansa/final_project_android/releases/download/CutePid_v2.0/CutePid.apk)
